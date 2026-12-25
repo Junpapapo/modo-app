@@ -7,7 +7,7 @@ This folder contains the complete, standalone public web assets for **Modo (mōd
 modo-app/
 ├── index.html          # Modern Minimalist Landing Page
 ├── privacy/
-│   └── index.html      # Privacy Policy (Dual EN/KO, AdMob & SQLite compliant)
+│   └── index.html      # Privacy Policy (Dual EN/KO, Zero-Ads & SQLite compliant)
 ├── terms/
 │   └── index.html      # Terms of Service
 └── README.md
